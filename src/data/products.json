@@ -1,0 +1,82 @@
+[
+    {
+      "id": 1,
+      "name": "Wireless Bluetooth Headphones",
+      "image": "photo.png",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "rating": 4,
+      "reviewCount": 125,
+      "isNew": true
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch Fitness Tracker",
+      "image": "photo1.png",
+      "price": 129.99,
+      "originalPrice": 149.99,
+      "rating": 5,
+      "reviewCount": 89,
+      "isNew": false
+    },
+    {
+      "id": 3,
+      "name": "Portable Bluetooth Speaker",
+      "image": "photo2.png",
+      "price": 59.99,
+      "originalPrice": null,
+      "rating": 3,
+      "reviewCount": 42,
+      "isNew": true
+    },
+    {
+      "id": 4,
+      "name": "Wireless Charging Pad",
+      "image": "photo3.png",
+      "price": 29.99,
+      "originalPrice": 39.99,
+      "rating": 4,
+      "reviewCount": 76,
+      "isNew": false
+    },
+    {
+      "id": 5,
+      "name": "Laptop Backpack with USB Charging",
+      "image": "photo4.png",
+      "price": 49.99,
+      "originalPrice": null,
+      "rating": 5,
+      "reviewCount": 203,
+      "isNew": false
+    },
+    {
+      "id": 6,
+      "name": "Noise Cancelling Headphones",
+      "image": "photo5.png",
+      "price": 199.99,
+      "originalPrice": 249.99,
+      "rating": 4,
+      "reviewCount": 156,
+      "isNew": true
+    },
+    {
+      "id": 7,
+      "name": "Smartphone Gimbal Stabilizer",
+      "image": "photo6.png",
+      "price": 89.99,
+      "originalPrice": 119.99,
+      "rating": 4,
+      "reviewCount": 68,
+      "isNew": false
+    },
+    {
+      "id": 8,
+      "name": "eyeglasses",
+      "image": "photo7.png",
+      "price": 119.99,
+      "originalPrice": null,
+      "rating": 5,
+      "reviewCount": 214,
+      "isNew": false
+    }
+  ]
